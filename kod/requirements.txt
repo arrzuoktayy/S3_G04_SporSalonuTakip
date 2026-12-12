@@ -1,0 +1,3 @@
+# Harici kütüphane kullanılmamıştır.
+# tkinter, sqlite3, datetime, re, calendar ve abc Python ile birlikte gelir.
+# Gerekli sürüm: Python 3.8 veya üzeri.
