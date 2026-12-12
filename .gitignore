@@ -8,3 +8,6 @@ venv/
 
 # PyCharm ayarları
 .idea/
+
+# Veri tabanı dosyası depoya eklenmez, yalnızca zip içine konur
+*.db
