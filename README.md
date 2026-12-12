@@ -100,6 +100,15 @@ Katmanlar arasındaki akış: **gui → services (SalonYonetimi) → database (V
 | `sunum.pdf` | Ders sunumu |
 | `commit_gecmisi.pdf` | GitHub Commits ve Contributors sayfaları |
 
+## Yapay Zekâ Kullanım Beyanı
+
+| Katman / dosya | Kullanılan araç | Ne için kullanıldı |
+|---|---|---|
+| Arayüz (`gui/`) | [araç adı] | [ör. pencere yerleşimi, tema ve arayüz kodu] |
+| Veri tabanı şeması ve SQL (`veritabani.sql`, sorgular) | [araç adı] | [ör. tablo tasarımı, SQL sözdizimi, hata çözümü] |
+| Dokümantasyon (README, sınıf diyagramı) | [araç adı] | [ör. README düzenleme, diyagram çizimi] |
+| Python OOP iş mantığı (`models/`, `services/`, `database/veritabani.py`) | [araç adı / kullanılmadı] | [kullanıldıysa ne için] |
+
 ## GitHub deposu
 
-https://github.com/............/S3_G04_SporSalonuTakip
+https://github.com/elfwsd35/S3_G04_SporSalonuTakip

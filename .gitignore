@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+*.pyc
+
+# Sanal ortam
+.venv/
+venv/
+
+# PyCharm ayarları
+.idea/
