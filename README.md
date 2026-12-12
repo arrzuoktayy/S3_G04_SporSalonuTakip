@@ -104,10 +104,10 @@ Katmanlar arasındaki akış: **gui → services (SalonYonetimi) → database (V
 
 | Katman / dosya | Kullanılan araç | Ne için kullanıldı |
 |---|---|---|
-| Arayüz (`gui/`) | [araç adı] | [ör. pencere yerleşimi, tema ve arayüz kodu] |
-| Veri tabanı şeması ve SQL (`veritabani.sql`, sorgular) | [araç adı] | [ör. tablo tasarımı, SQL sözdizimi, hata çözümü] |
-| Dokümantasyon (README, sınıf diyagramı) | [araç adı] | [ör. README düzenleme, diyagram çizimi] |
-| Python OOP iş mantığı (`models/`, `services/`, `database/veritabani.py`) | [araç adı / kullanılmadı] | [kullanıldıysa ne için] |
+| Arayüz (`gui/`) | ChatGPT | Pencere yerleşimi, tema ve arayüz kodu |
+| Veri tabanı şeması ve SQL (`veritabani.sql`, sorgular) | Kullanılmadı | - |
+| Dokümantasyon (README, sınıf diyagramı) | Claude ve grup üyeleri | README düzenleme, diyagram çizimi |
+| Python OOP iş mantığı (`models/`, `services/`, `database/veritabani.py`) | Kullanılmadı | Sadece bazı yerler için yardım alındı |
 
 ## GitHub deposu
 
