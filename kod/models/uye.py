@@ -41,7 +41,10 @@ class Uye(Kisi):
 
     def aktif_mi(self, bugun=None):
         bugun = bugun or date.today()
-        return self._bitis_tarihi is not None and self._bitis_tarihi >= bugun
+        return (
+            self._bitis_tarihi is not None
+            and self._baslangic_tarihi <= bugun <= self._bitis_tarihi
+        )
 
     def kalan_gun(self, bugun=None):
         bugun = bugun or date.today()
