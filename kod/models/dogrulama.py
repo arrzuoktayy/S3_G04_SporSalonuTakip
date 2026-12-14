@@ -24,8 +24,10 @@ def metin_dogrula(deger, alan_adi, en_fazla=50):
 
 def isim_dogrula(deger, alan_adi):
     deger = metin_dogrula(deger, alan_adi)
-    if not _ISIM_DESENI.match(deger):
-        raise DogrulamaHatasi(f"{alan_adi} yalnızca harf içermelidir.")
+    if not _ISIM_DESENI.match(deger) or not any(karakter.isalpha() for karakter in deger):
+        raise DogrulamaHatasi(
+            f"{alan_adi} en az bir harf içermeli ve yalnızca geçerli karakterler kullanılmalıdır."
+        )
     return deger
 
 
