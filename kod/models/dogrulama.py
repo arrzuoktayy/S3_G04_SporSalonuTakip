@@ -1,4 +1,5 @@
 import calendar
+import math
 import re
 from datetime import date, datetime
 
@@ -57,6 +58,8 @@ def ondalik_dogrula(deger, alan_adi, en_az=0.0):
         sayi = float(str(deger).strip().replace(",", "."))
     except (TypeError, ValueError):
         raise DogrulamaHatasi(f"{alan_adi} sayısal bir değer olmalıdır.")
+    if not math.isfinite(sayi):
+        raise DogrulamaHatasi(f"{alan_adi} sonlu bir sayı olmalıdır.")
     if sayi <= en_az:
         raise DogrulamaHatasi(f"{alan_adi} {en_az:g} değerinden büyük olmalıdır.")
     return round(sayi, 2)
