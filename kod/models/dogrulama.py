@@ -33,7 +33,7 @@ def isim_dogrula(deger, alan_adi):
 
 def telefon_dogrula(deger):
     rakamlar = str(deger or "").replace(" ", "").replace("-", "")
-            if not re.fullmatch(r"[0-9]{10,11}", rakamlar):
+    if not re.fullmatch(r"[0-9]{10,11}", rakamlar):
         raise DogrulamaHatasi("Telefon 10 veya 11 haneli olmalı ve yalnızca rakam içermelidir.")
     return rakamlar
 
