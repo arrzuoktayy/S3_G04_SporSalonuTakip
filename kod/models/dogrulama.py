@@ -10,7 +10,7 @@ GUNLER = ["Pazartesi", "Salı", "Çarşamba", "Perşembe", "Cuma", "Cumartesi", 
 
 _ISIM_DESENI = re.compile(r"^[A-Za-zÇĞİÖŞÜçğıöşü .'-]+$")
 _EPOSTA_DESENI = re.compile(r"^[\w.+-]+@[\w-]+(\.[\w-]+)+$")
-_SAAT_DESENI = re.compile(r"^([01]\d|2[0-3]):[0-5]\d$")
+_SAAT_DESENI = re.compile(r"^([01][0-9]|2[0-3]):[0-5][0-9]$")
 
 
 def metin_dogrula(deger, alan_adi, en_fazla=50):
@@ -68,6 +68,8 @@ def ondalik_dogrula(deger, alan_adi, en_az=0.0):
 
 
 def tarih_coz(deger, alan_adi="Tarih"):
+    if isinstance(deger, datetime):
+        return deger.date()
     if isinstance(deger, date):
         return deger
     try:
