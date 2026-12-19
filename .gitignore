@@ -11,3 +11,6 @@ venv/
 
 # Veri tabanı dosyası depoya eklenmez, yalnızca zip içine konur
 *.db
+
+# Teslim zip dosyası
+*.zip
