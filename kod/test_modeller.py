@@ -1,7 +1,13 @@
 import unittest
-from datetime import date
+from datetime import date, datetime
 
-from models.dogrulama import isim_dogrula, ondalik_dogrula, telefon_dogrula
+from models.dogrulama import (
+    isim_dogrula,
+    ondalik_dogrula,
+    saat_dogrula,
+    tarih_coz,
+    telefon_dogrula,
+)
 from models.hatalar import DogrulamaHatasi
 from models.uye import Uye
 
@@ -13,6 +19,17 @@ class ModelTestleri(unittest.TestCase):
             with self.subTest(deger=deger):
                 with self.assertRaises(DogrulamaHatasi):
                     ondalik_dogrula(deger, "Ücret")
+    def test_datetime_degerinden_tarih_alir(self):
+        deger = datetime(2026, 12, 19, 14, 30)
+        self.assertEqual(tarih_coz(deger), date(2026, 12, 19))
+
+    def test_gecersiz_saatleri_reddeder(self):
+        self.assertEqual(saat_dogrula("09:30"), "09:30")
+
+        for deger in ("24:00", "0９:30"):
+            with self.subTest(deger=deger):
+                with self.assertRaises(DogrulamaHatasi):
+                    saat_dogrula(deger)
 
     def test_uyelik_tarih_araliginda_aktif(self):
         uye = Uye("Ayşe", "Yılmaz", "5551234567", "", 1,
