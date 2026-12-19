@@ -68,6 +68,8 @@ def ondalik_dogrula(deger, alan_adi, en_az=0.0):
 
 
 def tarih_coz(deger, alan_adi="Tarih"):
+    if isinstance(deger, datetime):
+        return deger.date()
     if isinstance(deger, date):
         return deger
     try:
